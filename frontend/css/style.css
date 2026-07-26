@@ -1,0 +1,169 @@
+/* =========================================================
+   Sports Equipment Rental & Playground Booking System
+   Global Stylesheet
+   ========================================================= */
+
+:root {
+    --sbs-primary: #1e6f5c;
+    --sbs-primary-dark: #164f42;
+    --sbs-accent: #f4a261;
+    --sbs-bg: #f6f8f7;
+    --sbs-card-radius: 1rem;
+    --sbs-transition: all 0.2s ease-in-out;
+}
+
+body {
+    background-color: var(--sbs-bg);
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #2b2b2b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.sbs-navbar {
+    background: linear-gradient(90deg, var(--sbs-primary) 0%, var(--sbs-primary-dark) 100%);
+}
+
+.sbs-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+    transition: var(--sbs-transition);
+}
+
+.sbs-navbar .nav-link:hover,
+.sbs-navbar .nav-link.active {
+    color: #ffffff !important;
+}
+
+/* ---------- Footer ---------- */
+.sbs-footer {
+    background-color: var(--sbs-primary-dark);
+    color: rgba(255, 255, 255, 0.85);
+    padding: 1.5rem 0;
+    margin-top: 3rem;
+}
+
+/* ---------- Cards ---------- */
+.card {
+    border: none;
+    border-radius: var(--sbs-card-radius);
+    transition: var(--sbs-transition);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.option-card {
+    cursor: pointer;
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    border: 2px solid transparent;
+}
+
+.option-card:hover {
+    border-color: var(--sbs-primary);
+}
+
+.option-card .option-icon {
+    font-size: 2.75rem;
+    margin-bottom: 1rem;
+}
+
+.booking-card .card-header {
+    border-radius: var(--sbs-card-radius) var(--sbs-card-radius) 0 0;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eef1f0;
+}
+
+.booking-card .card-footer {
+    border-radius: 0 0 var(--sbs-card-radius) var(--sbs-card-radius);
+}
+
+.booking-details li {
+    padding: 0.15rem 0;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    border-radius: 0.6rem;
+    transition: var(--sbs-transition);
+}
+
+.btn-primary {
+    background-color: var(--sbs-primary);
+    border-color: var(--sbs-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--sbs-primary-dark);
+    border-color: var(--sbs-primary-dark);
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+/* ---------- Forms ---------- */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--sbs-primary);
+    box-shadow: 0 0 0 0.2rem rgba(30, 111, 92, 0.15);
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+/* ---------- Badges ---------- */
+.badge {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 0.5em 0.75em;
+}
+
+/* ---------- Loading Overlay ---------- */
+#loadingOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.75);
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ---------- Toast container ---------- */
+#toastContainer {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 2100;
+}
+
+/* ---------- Utility ---------- */
+.hero-section {
+    padding: 3rem 0;
+}
+
+.section-title {
+    font-weight: 700;
+    color: var(--sbs-primary-dark);
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 1.5rem 0;
+    }
+}
